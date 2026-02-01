@@ -251,3 +251,4 @@ Este guia inclui:
 - Todos os servidores usam Ubuntu 24.04
 - O tipo de servidor pode ser alterado em `config.json`
 - A localização padrão é `nbg1` (Nuremberg), mas pode ser alterada
+# hetzner-cluster
