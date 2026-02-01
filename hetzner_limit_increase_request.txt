@@ -1,0 +1,43 @@
+Subject: Request for Server Limit Increase to 10 Servers
+
+Dear Hetzner Cloud Support Team,
+
+I am requesting an increase in the server limit for my account to 10 servers to support a production Docker Swarm cluster infrastructure.
+
+**Purpose and Services:**
+
+I am deploying a high-availability Docker Swarm cluster for production workloads that requires:
+
+- **3 Manager nodes** for cluster orchestration and high availability (1 existing + 2 new)
+- **2 Worker nodes** for running containerized applications and services
+- **1 Database server** dedicated to PostgreSQL for application data storage
+- **Additional capacity** for future scaling and redundancy (4 additional servers for expansion, staging environments, or backup nodes)
+
+**Current Infrastructure:**
+- Currently operating 5 servers in Nuremberg (nbg1) datacenter
+- Using server types: CPX32, CX23, and CX33
+- All servers are actively used for production services
+
+**Services to be hosted:**
+- Docker Swarm cluster management (Portainer)
+- Reverse proxy and load balancing (Traefik)
+- Workflow automation (n8n)
+- Monitoring and observability stack (Prometheus, Grafana, Loki)
+- PostgreSQL database server
+- Various containerized applications requiring horizontal scaling
+
+**Justification:**
+This infrastructure is essential for:
+1. High availability and fault tolerance
+2. Production-grade container orchestration
+3. Scalable application deployment
+4. Future growth and expansion needs
+
+The cluster architecture follows Docker Swarm best practices with multiple manager nodes for redundancy and worker nodes for application workloads.
+
+I understand that limit change requests are validated manually, and I am available to provide any additional information if needed.
+
+Thank you for your consideration.
+
+Best regards,
+[Your Name]

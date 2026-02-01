@@ -1,0 +1,7 @@
+config.json
+servers_created.json
+*.pyc
+__pycache__/
+.venv/
+venv/
+*.log

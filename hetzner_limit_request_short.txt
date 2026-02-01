@@ -1,0 +1,10 @@
+I am deploying a production Docker Swarm cluster for high-availability container orchestration. The infrastructure requires:
+
+- 3 Manager nodes for cluster orchestration and redundancy
+- 2 Worker nodes for running containerized applications
+- 1 Dedicated PostgreSQL database server
+- 4 Additional servers for future scaling, staging environments, and backup nodes
+
+Services hosted include: Docker Swarm management (Portainer), reverse proxy (Traefik), workflow automation (n8n), monitoring stack (Prometheus/Grafana), and various containerized applications requiring horizontal scaling.
+
+Currently operating 5 servers in Nuremberg (nbg1) datacenter. The additional capacity is needed for production workloads, high availability, and future expansion.
